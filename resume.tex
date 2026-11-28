@@ -186,6 +186,16 @@
 \section{Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
+          {\textbf{AgentMatic} $|$ \emph{Go, Agentic AI, Kubernetes, Protobuf, Gemini SDK}}{\href{https://github.com/tesla59/agentmatic-agent-runtime}{\underline{github.com/tesla59/agentmatic-agent-runtime}}}
+          \resumeItemListStart
+            \resumeItem{Architected a \textbf{Kubernetes} DevOps runtime in \textbf{Go}, building a \textbf{5.6k+} LOC codebase with an \textbf{LLM}-powered reasoning and tool-execution engine, \textbf{23 Kubernetes} operations, and a streaming \textbf{ConnectRPC} server for CLI and web clients}
+            \resumeItem{Engineered a zero-trust, multi-tenant security model integrating \textbf{Kubernetes} \textbf{TokenReview} authentication and pre-tool \textbf{SubjectAccessReview} authorization, enforcing developer \textbf{RBAC} policies and least-privilege \textbf{ServiceAccount} access}
+            \resumeItem{Developed a \textbf{3-stage} tool interception pipeline for credential masking, \textbf{Kubernetes} metadata pruning, and response truncation, capping outputs at \textbf{8 KB} and \textbf{1,000} log lines to control \textbf{LLM} context growth and prevent credential leaks}
+            % \resumeItem{Designed a race-safe, \textbf{multi-tenant} session store with identity-partitioned persistence, \textbf{atomic disk snapshots}, and decoupled execution locks, enabling concurrent inspection, cancellation, and streaming without blocking state operations}
+            % \resumeItem{Established a comprehensive \textbf{Go} testing suite comprising \textbf{66+} test suites and \textbf{3.7k+} lines of test code, validating \textbf{Kubernetes} authentication, \textbf{RBAC} enforcement, session concurrency, and runtime behavior under Go's race detector}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
           {\textbf{Blaze} $|$ \emph{Go, Next.js, PostgreSQL, WebSocket, WebRTC}}{\href{https://github.com/tesla59/blaze}{\underline{github.com/tesla59/blaze}}}
           \resumeItemListStart
             \resumeItem{Coded an Omegle-like real-time video chat platform using \textbf{Gorilla WebSockets} in \textbf{Go}, achieving \textbf{10,000+} concurrent WebSocket connections on a single core, following SOLID principles and a modular design for concurrent session handling}
@@ -193,12 +203,12 @@
             % \resumeItem{Transformed \& organised robust \textbf{CI/CD} pipelines using \textbf{GitHub Actions}, automating deployment workflows reducing release times by \textbf{70\%}, and containerized application with Docker for consistent multi-environment deployments}
           \resumeItemListEnd
 
-      \resumeProjectHeading
-          {\textbf{GoLoadBalancer} $|$ \emph{Go, Docker, Load Balancer, Concurrency}}{\href{https://github.com/tesla59/GoLoadBalancer}{\underline{github.com/tesla59/GoLoadBalancer}}}
-          \resumeItemListStart
-            \resumeItem{Developed a concurrent \textbf{Go} load balancer with round-robin routing, inspired by \textbf{Kubernetes} v1.24 operator architecture}
-            \resumeItem{Orchestrated \textbf{3+} load balancers and \textbf{5+} workers using \textbf{Goroutines}, \textbf{Docker}, and \textbf{SQLite 3} for worker health metrics}
-          \resumeItemListEnd
+      % \resumeProjectHeading
+      %     {\textbf{GoLoadBalancer} $|$ \emph{Go, Docker, Load Balancer, Concurrency}}{\href{https://github.com/tesla59/GoLoadBalancer}{\underline{github.com/tesla59/GoLoadBalancer}}}
+      %     \resumeItemListStart
+      %       \resumeItem{Developed a concurrent \textbf{Go} load balancer with round-robin routing, inspired by \textbf{Kubernetes} v1.24 operator architecture}
+      %       \resumeItem{Orchestrated \textbf{3+} load balancers and \textbf{5+} workers using \textbf{Goroutines}, \textbf{Docker}, and \textbf{SQLite 3} for worker health metrics}
+      %     \resumeItemListEnd
 
       % \resumeProjectHeading
       %     {\textbf{WhisperWeb} $|$ \emph{Go, Fiber, REST APIs, SQLite, Docker}}{\href{https://github.com/tesla59/whisperweb-backend}{\underline{github.com/tesla59/whisperweb-backend}}}
@@ -232,8 +242,8 @@
      \textbf{Languages}{: Go, Java, C, C++, TypeScript, JavaScript, Python} \\
      \textbf{Frameworks \& Testing}{: Spring Boot, Next.js, Flutter, Iris, Gorilla WebSocket, GoFiber, Playwright} \\
      \textbf{Cloud \& DevOps}{: AWS, Google Cloud, Azure, Docker, Kubernetes, Terraform, Ansible, Helm, GitHub Actions} \\
-     \textbf{Tools \& Observability}{: Linux, Git, SQL, Kafka, Redis, gRPC, NGINX, Prometheus, Grafana, New Relic, Cloud IAM}
-     \textbf{Competitive Programming}{: Codeforces (1148) — codeforces.com/profile/tesla59}
+     \textbf{Tools \& Observability}{: Linux, Git, SQL, Kafka, Redis, gRPC, NGINX, Prometheus, Grafana, New Relic, Cloud IAM} \\
+     \textbf{Competitive Programming}{: Codeforces (1262) — codeforces.com/profile/tesla59}
     }}
  \end{itemize}
 
